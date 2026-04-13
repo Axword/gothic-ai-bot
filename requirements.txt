@@ -1,0 +1,9 @@
+pyautogui
+pygetwindow
+psutil
+opencv-python
+numpy
+mss
+pillow
+keyboard
+zenkit
